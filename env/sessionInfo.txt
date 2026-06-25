@@ -1,0 +1,13 @@
+R 4.3.3 
+DESeq2           1.42.1
+WGCNA            1.72.5
+clusterProfiler  4.10.1
+fgsea            1.28.0
+SPIA             2.54.0
+progeny          1.24.0
+dorothea         1.14.1
+decoupleR        2.8.0
+STRINGdb         2.14.3
+Python 3.10.12
+numpy 2.2.6
+matplotlib 3.10.8

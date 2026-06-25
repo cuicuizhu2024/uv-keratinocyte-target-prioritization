@@ -1,0 +1,43 @@
+; NPT equilibration (500 ps, position-restrained; + 1 ns extension to density plateau)
+; Reconstructed from documented production parameters in methods_docking_md_params.md (section B).
+; Byte-original: stg08C_md_equilibration/scripts/npt.mdp (upstream CJ_dock_MD repo).
+
+define               = -DPOSRES -DPOSRES_LIG -DPOSRES_COFACTOR
+
+integrator           = md
+dt                   = 0.002         ; ps  (2 fs)
+nsteps               = 250000        ; 500 ps
+continuation         = yes
+
+constraints          = h-bonds
+constraint_algorithm = lincs
+lincs_iter           = 1
+lincs_order          = 4
+
+cutoff-scheme        = Verlet
+nstlist              = 10
+pbc                  = xyz
+
+coulombtype          = PME
+rcoulomb             = 1.0
+pme_order            = 4
+fourierspacing       = 0.12
+
+vdwtype              = Cut-off
+rvdw                 = 1.0
+DispCorr             = EnerPres
+
+tcoupl               = V-rescale
+tc-grps              = Protein Non-Protein
+tau_t                = 1.0 1.0
+ref_t                = 310 310
+
+pcoupl               = C-rescale
+pcoupltype           = isotropic
+tau_p                = 5.0
+ref_p                = 1.0
+compressibility      = 4.5e-5
+refcoord_scaling     = com           ; required for POSRES + NPT
+
+gen_vel              = no
+nstenergy            = 500

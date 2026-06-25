@@ -1,0 +1,21 @@
+compound_id	n_intersection	n_layer2_targets	n_hub_targets	n_communities_covered	mean_integrated_score	max_integrated_score	top_target_symbols	n_targets_in_l2	direction_bias_l2	direction_profile_l2	odds_ratio	p_adj_bh	significant	efficacy_score	compound_rank
+CJ_F_066	142	33	37	6	14.7	74.7	AKR1B1|ESR1|AKR1B10|NFKBIA|CYP1A1	33	0.333	Not significant	Inf	1	FALSE	64.2	1
+CJ_F_053	4	2	0	3	57.8	74.7	AKR1B1|CA12|P4HB|CA2	2	0.333	Not significant	Inf	1	FALSE	50.4	2
+CJ_F_068	6	3	0	4	50.5	74.7	AKR1B1|CA12|P4HB|AKR1B10|CA2	3	0	Not significant	Inf	1	FALSE	49.6	3
+CJ_F_054	5	2	1	4	51.1	74.7	AKR1B1|CA12|P4HB|CA2|PTGS2	2	0.333	Not significant	Inf	1	FALSE	48.9	4
+CJ_F_069	8	4	0	4	46.8	74.7	AKR1B1|CA12|P4HB|AKR1B10|CA2	4	0.2	Not significant	Inf	1	FALSE	47.7	5
+CJ_F_052	46	13	12	5	22.9	74.7	AKR1B1|CA12|ESR1|AKR1B10|NFKBIA	13	0.385	Not significant	Inf	1	FALSE	42.7	6
+CJ_F_047	5	2	0	2	48.9	74.7	AKR1B1|CA12|P4HB|AKR1B10|RNASEL	2	0.333	Not significant	Inf	1	FALSE	39	7
+CJ_F_067	5	2	0	2	48.9	74.7	AKR1B1|CA12|P4HB|AKR1B10|RNASEL	2	0.333	Not significant	Inf	1	FALSE	39	8
+CJ_F_070	5	2	0	2	46.2	74.7	AKR1B1|CA12|AKR1B10|CYP1A1|RPS6KA3	2	1	Not significant	Inf	1	FALSE	36.8	9
+CJ_F_043	48	10	9	5	17.7	74.7	AKR1B1|CA12|AKR1B10|CA2|EGFR	10	0	Not significant	Inf	1	FALSE	34.8	10
+CJ_F_015	1	0	0	1	48.5	48.5	CA2	0		Not significant	Inf	1	FALSE	32.3	11
+CJ_F_045	8	2	2	4	25.2	55.9	CA12|GSTP1|CYP1B1|HMOX1|HSP90AB1	2	1	Not significant	Inf	1	FALSE	27.3	12
+CJ_F_046	12	2	3	4	21.6	41.1	JUN|DPP4|MMP2|GALNT2|CASP3	2	1	Not significant	Inf	1	FALSE	24.3	13
+CJ_F_007	2	2	0	1	33.9	37.9	DPP4|GALNT2	2	1	Not significant	Inf	1	FALSE	22.5	14
+CJ_F_060	19	2	3	5	13.8	49.4	AKR1B10|CASP3|NQO1|TOP2A|CASP8	2	0	Not significant	Inf	1	FALSE	21.8	15
+CJ_F_008	2	0	0	2	30.6	48.5	CA2|CA14	0		Not significant	Inf	1	FALSE	21.4	16
+CJ_F_002	6	1	2	4	18.9	32.3	HMOX1|IL6|PKM|NOS1|APLP1	1	1	Not significant	Inf	1	FALSE	20.9	17
+CJ_F_065	4	1	0	3	20.2	48.5	CA2|COMT|CA14|AHCY	1	1	Not significant	Inf	1	FALSE	17.9	18
+CJ_F_048	2	0	1	2	14.6	20.6	MCL1|CYP2D6	0		Not significant	Inf	1	FALSE	8.1	19
+CJ_F_095	6	0	0	3	9.7	48.5	CA2|SQLE|COQ2|COQ6|PDSS2	0		Not significant	Inf	1	FALSE	8	20

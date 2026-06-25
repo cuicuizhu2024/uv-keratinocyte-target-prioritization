@@ -1,0 +1,7 @@
+replicate	nvt_gen_seed	gen_vel	gen_temp_K	production_mdp	S1_ligand_outcome
+rep1	10001	yes	310	md_production.mdp (gen_vel=no, continuation=yes)	escaped pocket (surface-adsorbed)
+rep2	20002	yes	310	md_production.mdp (gen_vel=no, continuation=yes)	bound (~3.2 A)
+rep3	30003	yes	310	md_production.mdp (gen_vel=no, continuation=yes)	bound (~3.2 A)
+# Source: stg08G_replicate_md__optional/scripts/repN/nvt_repN.mdp (upstream CJ_dock_MD repo).
+# Each replicate re-runs the full NVT->NPT->production chain from the em-relaxed state;
+# the only difference between replicates is the NVT Maxwell velocity seed above.

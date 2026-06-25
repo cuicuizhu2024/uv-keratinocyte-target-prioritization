@@ -1,0 +1,44 @@
+{
+  "n_targets": 202,
+  "n_compounds": 20,
+  "n_edges": 336,
+  "N_draws": 20000,
+  "A_target_weight_sensitivity": {
+    "perturbation": "each weight x Uniform(0.5,1.5), renormalized; N=20000 seed=0",
+    "AKR1B1": {
+      "rank1": 0.98965,
+      "top5": 1.0,
+      "top10": 1.0
+    },
+    "AKR1B1_equal_weights_rank": 1,
+    "AKR1B1_leave_one_out_rank": {
+      "score_composite": 2,
+      "score_ppi_degree": 1,
+      "score_n_compounds": 1,
+      "score_layer2": 1,
+      "score_betweenness": 1
+    }
+  },
+  "A_compound_weight_sensitivity": {
+    "perturbation": "each weight x Uniform(0.5,1.5), renormalized; N=20000",
+    "quercetin_CJ_F_066": {
+      "rank1": 0.80115,
+      "top5": 0.9623,
+      "top10": 1.0
+    }
+  },
+  "B_degree_bias": {
+    "compound_efficacy_vs_n_intersection_spearman": 0.29,
+    "quercetin_edge_share": "142/336 = 42.3%",
+    "target_integrated_vs_ppi_degree_spearman": 0.64,
+    "target_integrated_vs_n_compounds_spearman": 0.536
+  },
+  "C_convergence_permutation": {
+    "method": "compound-degree-preserving random target draws from the 202 observed targets; N=20000 seed=1",
+    "limitation": "conditions on the observed target set; preserves compound degree, not target degree",
+    "AKR1B1_observed_compound_hits": 10,
+    "AKR1B1_empirical_p": 4.999750012499375e-05,
+    "null_max_convergence_mean": 4.93,
+    "null_max_convergence_p95": 6
+  }
+}

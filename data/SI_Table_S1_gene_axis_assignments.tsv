@@ -1,0 +1,97 @@
+gene_symbol	axis	subrole	evidence_strength	cell_side	citation_key	pmid	doi	justification
+NFE2L2	antioxidant	NRF2_master	strong	keratinocyte	schafer2015nrf2	25912479		NRF2 master regulator of keratinocyte redox defense in UV response
+KEAP1	antioxidant	NRF2_regulator	moderate	keratinocyte	marrot2008significance	18353146		KEAP1 knockdown induces phase-2 genes in NHK
+HMOX1	antioxidant	phase2_detox	strong	keratinocyte	tyrrell1999redox	10517538		UVA-inducible HO-1 emergency antioxidant in skin
+NQO1	antioxidant	phase2_detox	strong	keratinocyte	marrot2008significance	18353146		NQO1 strongly induced in NHK by solar UV via Nrf2
+GCLC	antioxidant	phase2_glutathione	strong	keratinocyte	marrot2008significance	18353146		GCLC induced in NHK under solar UV
+GCLM	antioxidant	phase2_glutathione	moderate	keratinocyte	gruber2009nfe2l2	19720622		NRF2-dependent, co-induced by UVA-1
+SOD1	antioxidant	SOD_CAT_GPX	strong	keratinocyte	sander2002photoaging	11918707		CuZn-SOD in epidermis; depleted in photoaged skin
+SOD2	antioxidant	SOD_CAT_GPX	strong	keratinocyte	sander2002photoaging	11918707		Mn-SOD in epidermis; depleted upon UV
+CAT	antioxidant	SOD_CAT_GPX	strong	keratinocyte	sander2002photoaging	11918707		Catalase depleted by acute UV in human skin
+GPX1	antioxidant	SOD_CAT_GPX	moderate	keratinocyte	mantena2006grape	16632120		GPx depleted by UVB in NHEK
+GPX4	antioxidant	SOD_CAT_GPX_ferroptosis	moderate	keratinocyte	feng2021nmn	34626772		GPX4 protects UVB keratinocytes from ferroptosis
+PRDX6	antioxidant	thioredoxin_peroxiredoxin	moderate	keratinocyte	kumin2007peroxiredoxin	18025307		Prdx6 cytoprotective vs UV keratinocyte apoptosis
+PRDX1	antioxidant	thioredoxin_peroxiredoxin	weak	keratinocyte	atalay2021protective	33800305		PRDX1 in UVB-keratinocyte redox proteome
+SRXN1	antioxidant	thioredoxin_peroxiredoxin	moderate	keratinocyte	wei2008sulfiredoxin	19057013		Sulfiredoxin reduces hyperoxidized Prx; AP-1 target in skin
+TXNRD2	antioxidant	thioredoxin_peroxiredoxin	weak	keratinocyte	lin2023tremella	37458972		TXNRD2 photoprotection in keratinocytes (single study)
+FTH1	antioxidant	iron_handling	strong	keratinocyte	tyrrell1999redox	10517538		Ferritin limits labile iron/Fenton chemistry under UVA
+FTL	antioxidant	iron_handling	moderate	keratinocyte	pelle2011protection	21950626		UVA releases iron from ferritin in NHEK
+FLG	skin_barrier	cornified_envelope	strong	keratinocyte	pendaries2014knockdown	24940654		Filaggrin; knockdown raises permeability and UV-B sensitivity
+LOR	skin_barrier	cornified_envelope	strong	keratinocyte	candi2005cornified	15803139		Loricrin, major cornified-envelope protein
+IVL	skin_barrier	cornified_envelope	strong	keratinocyte	candi2005cornified	15803139		Involucrin, early CE scaffold
+TGM1	skin_barrier	CE_crosslinking	strong	keratinocyte	nemes2000cholesterol	10644724		TGase-1 cross-links CE proteins/ceramides
+TGM3	skin_barrier	CE_crosslinking	moderate	keratinocyte	hitomi2003analysis	12850301		TGM3 in early CE assembly
+SPRR1B	skin_barrier	CE_precursor	moderate	keratinocyte	gibbs1993molecular	8325635		Small proline-rich CE-precursor
+SPRR2A	skin_barrier	CE_precursor	moderate	keratinocyte	gibbs1993molecular	8325635		Small proline-rich CE-precursor
+KRT5	skin_barrier	basal_keratin	strong	keratinocyte	chamcheu2010keratin	21176769		Basal keratin; EBS mutations
+KRT14	skin_barrier	basal_keratin	strong	keratinocyte	chamcheu2010keratin	21176769		Basal keratin; EBS mutations
+KRT1	skin_barrier	diff_keratin	strong	keratinocyte	chamcheu2010keratin	21176769		Suprabasal differentiation keratin
+KRT10	skin_barrier	diff_keratin	strong	keratinocyte	chamcheu2010keratin	21176769		Suprabasal differentiation keratin
+CLDN1	skin_barrier	tight_junction	strong	keratinocyte	bergmann2020claudin	32029783		Claudin-1 decrease impairs epidermal TJ barrier
+CLDN4	skin_barrier	tight_junction	weak	keratinocyte	basler2016tight	27853878		Epidermal TJ claudin (review)
+OCLN	skin_barrier	tight_junction	moderate	keratinocyte	volksdorf2017tight	28412298		Occludin in keratinocyte diff/proliferation
+TJP1	skin_barrier	tight_junction	strong	keratinocyte	basler2016tight	27853878		ZO-1 epidermal TJ protein, UV-modulated
+SPINK5	skin_barrier	desquamation_inhibitor	strong	keratinocyte	hovnanian2013netherton	23344365		LEKTI; loss -> Netherton barrier breakdown
+KLK5	skin_barrier	desquamation_protease	strong	keratinocyte	deraison2007lekti	17596512		Desquamation protease controlled by LEKTI
+KLK7	skin_barrier	desquamation_protease	strong	keratinocyte	deraison2007lekti	17596512		Desquamation protease controlled by LEKTI
+CDSN	skin_barrier	corneodesmosome	strong	keratinocyte	jonca2011corneodesmosomes	21628128		Corneodesmosin; stratum-corneum cohesion
+ABCA12	skin_barrier	barrier_lipid_transport	strong	keratinocyte	akiyama2013roles	23954554		Ceramide lipid transporter; required for barrier
+CERS3	skin_barrier	barrier_lipid_ceramide	strong	keratinocyte	eckl2013impaired	23549421		Very-long-chain ceramide synthase; barrier
+ELOVL4	skin_barrier	barrier_lipid_ulcfa	strong	keratinocyte	akiyama2017corneocyte	28623042		Ultra-long-chain FA for acylceramide/barrier
+AQP3	skin_barrier	water_handling	strong	keratinocyte	bollag2020aquaporin	32267715		Aquaporin-3; hydration, differentiation, barrier repair
+MMP1	anti_wrinkle_ecm	MMP_collagenase	strong		fisher1996molecular;fisher1997pathophysiology	8552187;9358139	10.1038/379335a0;10.1056/NEJM199711133372003	Interstitial collagenase; principal collagen-cleaving MMP induced by UV via AP-1.
+MMP2	anti_wrinkle_ecm	MMP_gelatinase_A	moderate		pittayapruek2016role	27271600	10.3390/ijms17060868	Gelatinase A; ECM degradation in photoaging (review classification).
+MMP3	anti_wrinkle_ecm	MMP_stromelysin	strong		fisher1997pathophysiology	9358139	10.1056/NEJM199711133372003	Stromelysin-1; raised in human skin by a single UV exposure.
+MMP7	anti_wrinkle_ecm	MMP_matrilysin	moderate		pittayapruek2016role	27271600	10.3390/ijms17060868	Matrilysin; MMP family acting on skin ECM (review classification).
+MMP9	anti_wrinkle_ecm	MMP_gelatinase_B	strong		fisher1997pathophysiology	9358139	10.1056/NEJM199711133372003	92-kDa gelatinase B; UV-induced; degrades basement-membrane/denatured collagen.
+MMP12	anti_wrinkle_ecm	MMP_metalloelastase	moderate		chen2005heat	15654955	10.1111/j.0022-202X.2004.23550.x	Macrophage metalloelastase; most active MMP against elastin; solar-elastosis turnover.
+MMP13	anti_wrinkle_ecm	MMP_collagenase_3	moderate		pittayapruek2016role	27271600	10.3390/ijms17060868	Collagenase-3; degrades fibrillar collagen (review classification).
+MMP14	anti_wrinkle_ecm	MMP_MT1	moderate		pittayapruek2016role	27271600	10.3390/ijms17060868	Membrane-type MMP; activates MMP-2 (review classification).
+TIMP1	anti_wrinkle_ecm	TIMP_inhibitor	strong		lahmann2001induction	11421072	10.1562/0031-8655(2001)073<0657:IOMFMM>2.0.CO;2	Endogenous MMP inhibitor; induced with MMP-1 in human dermis in vivo by UV.
+TIMP2	anti_wrinkle_ecm	TIMP_inhibitor	moderate		pittayapruek2016role	27271600	10.3390/ijms17060868	Tissue inhibitor of MMPs; MMP/TIMP balance in skin ECM (review).
+COL1A1	anti_wrinkle_ecm	collagen_synthesis	strong		quan2004solar;varani2000vitamin	15331399;10692106	10.1016/s0002-9440(10)63337-8;10.1046/j.1523-1747.2000.00902.x	Type I procollagen, major dermal structural collagen; reduced by UV via TGF-beta/Smad.
+COL1A2	anti_wrinkle_ecm	collagen_synthesis	strong		quan2004solar	15331399	10.1016/s0002-9440(10)63337-8	Type I procollagen chain; UV reduces type I procollagen via TbetaRII/Smad.
+ELN	anti_wrinkle_ecm	elastic_fiber	strong		bernstein1995ultraviolet	7636312	10.1111/1523-1747.ep12318419	Elastin/tropoelastin; UVB upregulates elastin promoter; solar elastosis.
+FBN1	anti_wrinkle_ecm	elastic_fiber_fibrillin	strong		naylor2011molecular;langton2010new	21612880;20572890	10.1016/j.maturitas.2011.04.011;10.1111/j.1468-2494.2010.00574.x	Fibrillin-1 microfibrils directly degraded by UV-B; early photoaging event; cosmetic-efficacy biomarker.
+LOX	anti_wrinkle_ecm	crosslinking	moderate		shao2018physical	29957839	10.1111/exd.13728	Lysyl oxidase; collagen cross-linking elevated in photodamaged dermis.
+TGFB1	anti_wrinkle_ecm	TGFb_signaling	strong		quan2004solar	15331399	10.1016/s0002-9440(10)63337-8	TGF-beta1; collagen-synthesis driver suppressed by UV (TbetaRII loss).
+TGFBR2	anti_wrinkle_ecm	TGFb_signaling	strong		quan2004solar	15331399	10.1016/s0002-9440(10)63337-8	TGF-beta type II receptor; UV down-regulates it, blocking procollagen synthesis.
+SMAD3	anti_wrinkle_ecm	TGFb_signaling	strong		quan2004solar	15331399	10.1016/s0002-9440(10)63337-8	Smad3; activation lost on UV downstream of TbetaRII, reducing procollagen.
+JUN	anti_wrinkle_ecm	AP1_signaling	strong		fisher1996molecular;fisher1998molecular	8552187;9732061	10.1038/379335a0	c-Jun (AP-1); UV rapidly induces it, driving MMP transcription.
+FOS	anti_wrinkle_ecm	AP1_signaling	strong		fisher1996molecular;fisher1998molecular	8552187;9732061	10.1038/379335a0	c-Fos (AP-1); heterodimerizes with c-Jun to form UV-induced AP-1 driving MMPs.
+CYR61	anti_wrinkle_ecm	AP1_signaling	moderate		quan2010ultraviolet	20164845	10.1038/jid.2010.29	CYR61/CCN1; UV/AP-1-induced mediator of MMP-1 up-regulation and procollagen suppression.
+IL1A	inflammation	IL1_family	strong	keratinocyte	kupper1987interleukin	3497177		UVB augments IL-1alpha in cultured human keratinocytes
+IL1B	inflammation	IL1_family	strong	keratinocyte	wang2020galectin	32312639		UVB-induced active IL-1beta in NHEK
+IL1RN	inflammation	IL1_family	moderate	keratinocyte	hirao1996elevation	8618047		UVB elevates keratinocyte IL-1ra in stratum corneum
+IL6	inflammation	IL6_TNF	strong	keratinocyte	grandjean2002relative	12126654		UVB enhances IL-6 via NF-kB/AP-1
+TNF	inflammation	IL6_TNF	moderate	keratinocyte	grandjean2003differential	12967650		TNF-alpha regulated in UVB keratinocytes
+CXCL8	inflammation	chemokine	strong	keratinocyte	venner1995interleukin	7551561		UVB induces IL-8 in human keratinocytes
+CXCL1	inflammation	chemokine	weak	keratinocyte	venner1995interleukin	7551561		GRO/CXCL1 induced by UVB with IL-8
+NFKB1	inflammation	NFkB_module	strong	keratinocyte	lewis2007uvb	17256146		UVB activates NF-kB in NHEK (unique mechanism)
+RELA	inflammation	NFkB_module	strong	keratinocyte	lewis2007uvb	17256146		NF-kB RelA, UVB-activated in NHEK
+NFKBIA	inflammation	NFkB_module	strong	keratinocyte	lewis2007uvb	17256146		UVB NF-kB is IkBalpha-degradation-independent
+PTGS2	inflammation	prostaglandin_COX	strong	keratinocyte	buckman1998cox2	9635856		COX-2 induced by UVB in human keratinocytes
+NLRP1	inflammation	inflammasome	strong	keratinocyte	fenini2018genome	30096351		NLRP1 essential UVB-sensing inflammasome in NHEK
+NLRP3	inflammation	inflammasome	moderate	keratinocyte	fenini2018genome	30096351		NLRP3 dispensable for UVB sensing in NHEK (corrective)
+CASP1	inflammation	inflammasome	strong	keratinocyte	sand2018expression	29348630		Human keratinocytes activate caspase-1 inflammasomes
+IL18	inflammation	inflammasome	strong	keratinocyte	fenini2018genome	30096351		UVB induces NLRP1-dependent IL-18 in NHEK
+S100A7	inflammation	alarmin	moderate	keratinocyte	son2016s100a7	27060579		UV increases S100A7 in NHK; RAGE->NF-kB->IL-6
+MAPK14	inflammation	p38_DUSP1	strong	keratinocyte	ren2016naringin	26908354		UVB activates p38 driving keratinocyte inflammation
+EDN1	pigmentation	kc_paracrine_factor	strong	keratinocyte	imokawa1992endothelins	1280264		Keratinocyte ET-1; UVB-upregulated melanocyte mitogen
+KITLG	pigmentation	kc_paracrine_factor	strong	keratinocyte	hachiya2001paracrine	11286626		Keratinocyte SCF; UVB-induced, drives pigmentation
+CSF2	pigmentation	kc_paracrine_factor	moderate	keratinocyte	imokawa1996gmcsf	8573102		Keratinocyte GM-CSF in UVA melanosis
+FGF2	pigmentation	kc_paracrine_factor	strong	keratinocyte	halaban1988basic	2459134		Keratinocyte bFGF, melanocyte mitogen; rises after UVB
+NGF	pigmentation	kc_paracrine_factor	moderate	keratinocyte	yaar1994trk	7929831		Keratinocyte NGF supports melanocyte survival/dendricity
+PTGS2	pigmentation	kc_paracrine_prostaglandin	moderate	keratinocyte	kim2012sirna	22506937		UV keratinocyte COX-2/PGE2 acts on melanocytes
+HGF	pigmentation	kc_paracrine_minor	weak	keratinocyte_minor	kim2017photodynamic	29045012		HGF melanogenic; predominantly fibroblast-derived
+IL1A	pigmentation	kc_upstream_inducer	moderate	keratinocyte	imokawa1992endothelins	1280264		Keratinocyte IL-1alpha; UVB trigger upstream of ET-1
+TP53	pigmentation	UV_sensor_POMC	strong	keratinocyte	cui2007central	17350573		Keratinocyte p53 drives POMC on UV (suntan)
+POMC	pigmentation	kc_aMSH_precursor	strong	keratinocyte	schauer1994proopiomelanocortin	8182158		Keratinocytes make alpha-MSH/ACTH; UV/IL-1 upregulate POMC
+F2RL1	pigmentation	melanosome_reception	strong	keratinocyte	seiberg2000protease	10623462		PAR-2 on keratinocytes; melanosome uptake; UV-upregulated
+MC1R	pigmentation	aMSH_receptor	strong	melanocyte_caveat	yardman2020skin	33320376		MC1R on melanocytes receives keratinocyte alpha-MSH
+MITF	pigmentation	master_TF	strong	melanocyte_caveat	hida2020elucidation	32854423		Melanocyte master melanogenic TF (not keratinocyte)
+TYR	pigmentation	melanin_synthesis	strong	melanocyte_caveat	hida2020elucidation	32854423		Tyrosinase; melanocyte-intrinsic
+RAB27A	pigmentation	melanosome_transport	strong	melanocyte_caveat	boissy2003melanosome	14756517		Rab27a melanosome transport in melanocyte (export side)
+PAM	pigmentation	POMC_processing_amidation	strong	keratinocyte	kumar2015pomc	26667899		PAM is the sole enzyme amidating alpha-MSH, the active POMC-derived melanocortin
+CPE	pigmentation	POMC_processing	moderate	keratinocyte	shen1997cpe	9144234		Carboxypeptidase E processes POMC and is required for alpha-MSH maturation
+CREB1	pigmentation	melanocortin_signaling_CREB	strong	keratinocyte	kim2024creb	38481807		CREB is the transcriptional node of the cutaneous alpha-MSH-CREB-MITF pigmentation pathway

@@ -1,0 +1,4 @@
+interaction_LRT_padj_lt_0.05: 10167 / 18251 (55.7%)
+reversed_class_interaction_sig_pct: 100.0
+persistent_same_interaction_sig_pct: 42.4
+DESeq2_version: 1.42.1
